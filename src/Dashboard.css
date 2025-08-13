@@ -1,0 +1,47 @@
+/* Dashboard.css */
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #F5BABB, #568F87);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.dashboard-container h1 {
+  font-size: 3rem;
+  color: #568F87;
+}
+
+.dashboard-container p {
+  font-size: 1.2rem;
+  color: #568F87;
+  margin-bottom: 30px;
+}
+
+.dashboard-container button {
+  background-color: #FFF5F2;
+  color: #568F87;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dashboard-container button:hover {
+  background-color: #064232;
+}
